@@ -32,6 +32,8 @@
       ae_attr,
       note,
       table_title,
+      table_source_link,
+      table_source_title,
       table_img,
       table_img_format,
     } = entryData;
@@ -132,6 +134,16 @@
       const tableTitleDiv = document.createElement("div");
       tableTitleDiv.innerText = table_title;
       tableDiv.appendChild(tableTitleDiv);
+      if (table_source_link && table_source_title) {
+        const sourceDiv = document.createElement("div");
+        sourceDiv.classList.add("table-source");
+        const sourceAnchor = document.createElement("a");
+        sourceAnchor.href = table_source_link;
+        sourceAnchor.target = "_blank";
+        sourceAnchor.innerText = table_source_title;
+        sourceDiv.append("(Source: ", sourceAnchor, ")");
+        tableDiv.appendChild(sourceDiv);
+      }
       const tableImgPath = getTableImgPath(table_img, table_img_format);
       const tableImg = document.createElement("img");
       tableImg.loading = "lazy";
