@@ -275,6 +275,11 @@ h3 {
   font-size: 1.2em;
   text-decoration: underline;
 }
+.entry > .table-wrapper > .table-source {
+  font-size: 0.85em;
+  text-decoration: none;
+  margin-top: -6px;
+}
 .entry > .table-wrapper img {
   max-width: calc(100% - 8px);
   max-height: 420px;

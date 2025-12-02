@@ -715,5 +715,32 @@ const DATA = {
         },
       ],
     },
+    {
+      category: "Skill Inheritance",
+      sections: [
+        {
+          row: 1,
+          entries: [],
+          subsections: [
+            {
+              align: "column",
+              sections: [
+                {
+                  section: "",
+                  entries: [
+                    {
+                      table_title: "Required Upgrade Materials",
+                      table_source_link: "https://youtu.be/3hscsmZ_UUg?t=152",
+                      table_source_title: "Miss Maven YouTube",
+                      table_img: "inheritance_upgrade_mats",
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   ],
 };
